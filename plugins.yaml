@@ -31,7 +31,7 @@ abis:
 # with the `slug` of the ABI currently being assembled.
 plugins:
   - repo: alphyriver/opnsense-oidc
-    tag: v1.0.2
+    tag: v1.1.0
     asset: "os-oidc-*-@SLUG@.pkg"
 
   - repo: alphyriver/opnsense-truenas-api-client
